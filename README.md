@@ -69,10 +69,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/keshavkumarj-code/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/keshavkumarj-code/Leetcode/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0148-sort-list) |
 | [0179-largest-number](https://github.com/keshavkumarj-code/Leetcode/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/keshavkumarj-code/Leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/keshavkumarj-code/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/keshavkumarj-code/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/keshavkumarj-code/Leetcode/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/keshavkumarj-code/Leetcode/tree/master/0027-remove-element) |
 | [0141-linked-list-cycle](https://github.com/keshavkumarj-code/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/keshavkumarj-code/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0148-sort-list) |
 | [0287-find-the-duplicate-number](https://github.com/keshavkumarj-code/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/keshavkumarj-code/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0876-middle-of-the-linked-list) |
@@ -160,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/keshavkumarj-code/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/keshavkumarj-code/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/keshavkumarj-code/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/keshavkumarj-code/Leetcode/tree/master/0876-middle-of-the-linked-list) |
