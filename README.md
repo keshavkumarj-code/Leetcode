@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/keshavkumarj-code/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/keshavkumarj-code/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/keshavkumarj-code/Leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/keshavkumarj-code/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0179-largest-number](https://github.com/keshavkumarj-code/Leetcode/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/keshavkumarj-code/Leetcode/tree/master/0242-valid-anagram) |
 ## Greedy
@@ -176,4 +178,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/keshavkumarj-code/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/keshavkumarj-code/Leetcode/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/keshavkumarj-code/Leetcode/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
